@@ -3,7 +3,7 @@
 
 ## Goal
 
-(creating a script nskali can only read write and excute)
+(learn to navigate linux,create filkes and control permisson)
 
 ## Commands I used
 
@@ -23,5 +23,5 @@ How I fixed it: chmod 755 hello.sh
 
 ## What I learned
 
-- Permissions: chmod 775 …chmod 640.. chmod 600
+- Permissions: chmod 755
 - Why not to work as root: wrong command can damage the entire system.
