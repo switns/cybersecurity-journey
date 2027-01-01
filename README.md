@@ -30,18 +30,18 @@ How I fixed it: chmod 755 hello.sh
 
 # Lesson 2: IP addresses and ports
 
-## Goal
+## Goal: opening a port on a web server 
 
 
 ## Key ideas
-- IP address:
-- Port:
-- Listening:
+- IP address: identifies the machine on a network
+- Port: identify the services
+- Listening: open port
 
 ## Commands I used
-- `python3 -m http.server 8000 --bind 127.0.0.1` :
-- `ss -tln` :
-- `curl http://127.0.0.1:8000` :
+- `python3 -m http.server 8000 --bind 127.0.0.1` : 127.0.0.1 - - 01/jan/2027 08:35:00 "GET / HTTP/1.1" 200 -
+- `ss -tln` : LISTEN 0 5 127.0.0.1:8000
+- `curl http://127.0.0.1:8000` : my first server
 
 ## Results
 - 200 means: request succeeded
