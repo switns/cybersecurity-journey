@@ -25,3 +25,30 @@ How I fixed it: chmod 755 hello.sh
 
 - Permissions: chmod 755
 - Why not to work as root: wrong command can damage the entire system.
+
+
+
+# Lesson 2: IP addresses and ports
+
+## Goal
+
+
+## Key ideas
+- IP address:
+- Port:
+- Listening:
+
+## Commands I used
+- `python3 -m http.server 8000 --bind 127.0.0.1` :
+- `ss -tln` :
+- `curl http://127.0.0.1:8000` :
+
+## Results
+- 200 means: request succeeded
+- 404 means: server answered but file doesn't exist
+- "Failed to connect" means: no connection was made because nothing was listening
+
+<img width="582" height="359" alt="Screenshot 2027-01-01 at 9 08 01 AM" src="https://github.com/user-attachments/assets/c2670af6-641a-42b2-a8b3-a6844a91e688" />
+<img width="472" height="551" alt="Screenshot 2027-01-01 at 9 08 18 AM" src="https://github.com/user-attachments/assets/6b2d390f-5180-4d2b-aeb9-7f63e7d042fb" />
+
+
